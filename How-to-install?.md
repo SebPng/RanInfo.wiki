@@ -69,7 +69,7 @@ Custom password length:
 
 ``ℝ𝕒𝕟𝕀𝕟𝕗𝕠 𝕧𝟙``
 
-``Name: Alex Smith``
-``Password: 4G#k2!LmQz8P``
+``Name: Alex Smith
+Password: 4G#k2!LmQz8P
 
-``If you loose this info it is gone forever``
+If you loose this info it is gone forever``
