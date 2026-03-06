@@ -1,44 +1,75 @@
-- Step 1: Move RanInfo to a Global Location
+- 1. Download the installer
+Download Install.sh from the GitHub release page.
+Or download it using the terminal:
 
-- Choose a directory for user scripts:
-- For your user only:
+``curl -L https://raw.githubusercontent.com/SebPng/RanInfo/main/Install.sh -o Install.sh``
 
-``mkdir -p ~/bin``
-``mv ~/Documents/GitHub/RanInfo/raninfo.py ~/bin/raninfo``
+- 2. Make the installer executable
 
-- For all users (system-wide):
+``chmod +x Install.sh``
 
-``sudo mv ~/Documents/GitHub/RanInfo/raninfo.py /usr/local/bin/raninfo``
+- 3. Run the installer
 
--Note: We rename raninfo.py → raninfo so the command is cleaner.
+``./Install.sh``
 
-- Step 2: Make RanInfo Executable
-``chmod +x ~/bin/raninfo``   # or /usr/local/bin/raninfo for system-wide
-- Step 3: Add to PATH (if needed)
+The installer will automatically:
 
-- Check if the folder is in your PATH:
+create a folder called ~/RanInfo
+download the RanInfo script
+make the script executable
 
-``echo $PATH``
+## Add RanInfo to your PATH
 
-- If not, add it permanently by editing your shell configuration (~/.bashrc or ~/.zshrc):
+To run raninfo from any folder, you must add the RanInfo folder to your PATH.
 
-``echo 'export PATH="$HOME/bin:$PATH"' >> ~/.bashrc``
+- Step 1
+
+Open your .bashrc file:
+
+``nano ~/.bashrc``
+Step 2
+
+Scroll to the bottom and add this line:
+
+``export PATH="$HOME/RanInfo:$PATH"``
+Step 3
+
+Save and exit.
+
+In nano:
+
+CTRL + X
+Y
+ENTER
+Step 4
+
+- Reload your terminal configuration:
+
 ``source ~/.bashrc``
-- This ensures the raninfo command is recognized from any directory.
 
-- Step 4: Verify the Installation
+Using RanInfo
 
-- Try the following commands:
+Now you can run RanInfo from anywhere:
+Generate both:
+
+``raninfo``
+
+Generate a name:
+
 ``raninfo --name``
-``raninfo --pass --length 16``
-``raninfo --name --pass --length 20``
-- It should work without ./ and generate random names and passwords.
 
-- Step 5: Updating RanInfo
+Generate a password:
 
-- To update RanInfo in the future, just overwrite the file in your scripts folder:
+``raninfo --pass``
 
-``cp raninfo.py ~/bin/raninfo``
-``chmod +x ~/bin/raninfo``
+Custom password length:
 
-- Note: Guide was written with the help of ChatGPT
+``raninfo --pass --length 20``
+Example Output
+
+``ℝ𝕒𝕟𝕀𝕟𝕗𝕠 𝕧𝟙``
+
+``Name: Alex Smith``
+``Password: 4G#k2!LmQz8P``
+
+``If you loose this info it is gone forever``
