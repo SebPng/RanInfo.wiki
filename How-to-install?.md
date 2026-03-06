@@ -65,7 +65,7 @@ Generate a password:
 Custom password length:
 
 ``raninfo --pass --length 20``
-Example Output
+- Example Output:
 
 ``ℝ𝕒𝕟𝕀𝕟𝕗𝕠 𝕧𝟙``
 
