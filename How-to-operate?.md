@@ -1,6 +1,12 @@
 Hi welcome back! Here are the basics!
-- **Commands**:
-- `raninfo` |Generates a random Name and a 16 character password
-- `raninfo --name` |Generates just a random name
-- `raninfo --password --length xyz` |Generates a random password with the length of xyz characters
-- Thanks for reading!
+List of commands:
+| Command | Info          |
+| ------- | ------------------ |
+|`raninfo --name` |Generate a fake name :white_check_mark:                                |
+|`raninfo --pass` |Generate a random password :white_check_mark:                    |
+|`raninfo --length N` |Set password length (default 12) :white_check_mark:        |
+|`raninfo --email` |Generate a random email ending with @fgm.fk :white_check_mark:                  |
+|`raninfo --strength PASSWORD` |Check password strength :x: 
+|`raninfo --multi N` |Generate multiple names/passwords/emails at once :white_check_mark: 
+|`raninfo --help / -h` |Show help menu with all commands :white_check_mark:
+|`raninfo --changelog / -c` |Show the changelog :white_check_mark:
