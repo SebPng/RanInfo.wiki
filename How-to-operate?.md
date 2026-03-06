@@ -1,5 +1,5 @@
 Hi welcome back! Here are the basics!
-_Here is the list of commands:_
+- _Here is the list of commands:_
 | Command | Info          |
 | ------- | ------------------ |
 |`raninfo --name` |Generate a fake name :white_check_mark:                                |
