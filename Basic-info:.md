@@ -3,4 +3,9 @@ This is a small Linux python project made with passion by Seb.❤️ This projec
 ## Supported versions:
 - Versions i am willing to fix if they break
 
-
+| Version | Supported          |
+| ------- | ------------------ |
+|1.0.0    | :x:
+|1.0.1    | :white_check_mark: 
+|1.1.0    | :white_check_mark:
+|2.0.0    | :white_check_mark: 
